@@ -1,0 +1,3 @@
+import { projects } from '../data/content'
+import { FingerprintTag } from './FingerprintTag'
+export function Projects() { return <div className="project-list">{projects.map((project, index) => <article className="project" key={project.title}><div className="project-index">0{index + 1}</div><div><p className="eyebrow">{project.subtitle}</p><h2>{project.title}</h2><p className="serif">{project.description}</p>{project.detail && <p className="flow">{project.detail}</p>}<div className="tech">{project.tech.map((item) => <span key={item}>{item}</span>)}</div><FingerprintTag value={project.fingerprint} /><a className="project-link" href={project.url} target="_blank" rel="noreferrer">View source ↗</a></div></article>)}</div> }
